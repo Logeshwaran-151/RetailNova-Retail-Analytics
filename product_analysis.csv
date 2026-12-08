@@ -1,0 +1,21 @@
+ProductID,Total_Quantity,Total_Revenue,ProductName
+P101,46,1840000,Laptop
+P102,39,780000,Smartphone
+P107,51,765000,Tablet
+P108,64,544000,Printer
+P105,54,270000,Monitor
+P113,39,253500,External SSD
+P115,45,247500,Smartwatch
+P114,42,176400,Gaming Headset
+P109,65,162500,Webcam
+P112,43,137600,Router
+P116,38,114000,Speaker
+P120,30,105000,Mechanical Keyboard
+P103,50,100000,Headphones
+P111,42,75600,Power Bank
+P104,50,50000,Keyboard
+P117,34,40800,Laptop Stand
+P119,45,40500,Wi-Fi Adapter
+P110,58,34800,USB Drive
+P118,63,28350,HDMI Cable
+P106,28,19600,Mouse
